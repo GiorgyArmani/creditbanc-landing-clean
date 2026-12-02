@@ -6,7 +6,7 @@ import { FloatingSupport } from '@/components/floating-support';
 import OpenAIConversion from '@/components/OpenAIConversion';
 
 export const metadata: Metadata = {
-  title: 'You’re Just Early — Credit Banc',
+  title: 'You’re Just Early',
   description:
     'Not quite at our funding minimums yet? This isn’t a no, it’s a not yet. Grab our free Business Credit Builder Course and the resources our clients use to grow.',
   alternates: { canonical: '/thanks-for-applying' },

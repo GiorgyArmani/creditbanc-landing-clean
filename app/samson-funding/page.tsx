@@ -11,7 +11,7 @@ import SamsonFunding from '@/components/SamsonFunding';
 // noindex: the page carries a third party's name and mark and is only ever
 // reached from Samson's own links, so it should not compete in search.
 export const metadata: Metadata = {
-  title: 'Samson Funding × Credit Banc — Business Funding With Up to 10-Year Terms',
+  title: { absolute: 'Samson Funding × Credit Banc — Business Funding With Up to 10-Year Terms' },
   description:
     'Samson Funding has partnered with Credit Banc to give business owners access to a nationwide lender network: lines of credit, equipment financing, A/R factoring, SBA loans, term loans, and more.',
   alternates: { canonical: '/samson-funding' },

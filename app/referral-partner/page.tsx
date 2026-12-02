@@ -8,7 +8,7 @@ import ReferralPartner from '@/components/ReferralPartner';
 // (e.g. /referral-partner?referral_partner=ali_ghamlouch), which the embedded
 // GHL form reads for attribution.
 export const metadata: Metadata = {
-  title: 'Referral Partner Portal — Credit Banc',
+  title: 'Referral Partner Portal',
   description:
     'Sent here by a CPA, banker, or consultant? Credit Banc helps business owners sort through funding options, cut through the noise, and figure out what actually makes sense.',
   alternates: { canonical: '/referral-partner' },

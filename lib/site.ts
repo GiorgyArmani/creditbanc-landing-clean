@@ -7,6 +7,14 @@ export const SITE = {
   email: 'support@creditbanc.io',
   phone: '321-334-5099',
   phoneTel: 'tel:+13213345099',
+  // Official public address; matches the Google Business Profile.
+  address: {
+    street: '27 The Plaza',
+    city: 'Locust Valley',
+    region: 'NY',
+    postalCode: '11560',
+    country: 'US',
+  },
 } as const;
 
 // All in-app routes (the GHL apex marketing pages have been replaced by native

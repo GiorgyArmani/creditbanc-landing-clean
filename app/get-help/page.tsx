@@ -9,7 +9,7 @@ import { FloatingSupport } from '@/components/floating-support';
 // calendar so a stuck student can grab a 15-minute advisor call without
 // completing the prequalification form first.
 export const metadata: Metadata = {
-  title: 'Get Help — Book a Free Call | Credit Banc',
+  title: 'Get Help — Book a Free Call',
   description:
     'Stuck? Book a free 15-minute call with a Credit Banc advisor for one-on-one help. Additional business credit repair support available too.',
   alternates: { canonical: '/get-help' },

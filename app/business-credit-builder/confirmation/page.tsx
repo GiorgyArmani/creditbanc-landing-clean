@@ -6,7 +6,7 @@ import Footer from '@/components/sections/Footer';
 import OpenAIPendingRegistration from '@/components/OpenAIPendingRegistration';
 
 export const metadata: Metadata = {
-  title: 'You’re In! — Business Credit Builder 101 | Credit Banc',
+  title: 'You’re In! — Business Credit Builder 101',
   description:
     'Your free Business Credit Builder 101 Course is on its way. Check your email for instant access.',
   alternates: { canonical: '/business-credit-builder/confirmation' },

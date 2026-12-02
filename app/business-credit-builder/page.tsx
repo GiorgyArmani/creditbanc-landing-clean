@@ -4,7 +4,7 @@ import Footer from '@/components/sections/Footer';
 import BusinessCreditBuilder from '@/components/BusinessCreditBuilder';
 
 export const metadata: Metadata = {
-  title: 'Free Business Credit Builder 101 Course — Credit Banc',
+  title: 'Free Business Credit Builder 101 Course',
   description:
     'You built the business. We’ll help you build the credit. Our free Business Credit Builder 101 Course shows you how to get bigger approvals, better terms, and no personal guarantees.',
   alternates: { canonical: '/business-credit-builder' },

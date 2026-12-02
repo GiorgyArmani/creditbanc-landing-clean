@@ -1,12 +1,12 @@
 # Credit Banc
 
-> Credit Banc helps small business owners and real estate investors compare working capital, SBA, and real estate financing options with monthly payment structures and one-on-one Advisor support from first conversation through closing. Headquartered in the United States.
+> Credit Banc helps small business owners and real estate investors compare working capital, SBA, and real estate financing options with monthly payment structures and one-on-one Advisor support from first conversation through closing. Headquartered in Locust Valley, New York, serving businesses across the United States.
 
 ## What Credit Banc offers
 
-- **SBA Financing** — Government-backed financing for working capital, acquisitions, real estate, refinancing, startup costs, and larger growth plans. Terms up to 25 years. https://creditbanc.io/sba-loans
-- **Real Estate Financing** — Property financing for investors and business owners: rentals, fix-and-flips, construction, commercial mortgages, and owner-occupied real estate. https://creditbanc.io/real-estate-financing
-- **Small Business Funding** — Working capital, equipment financing, lines of credit, term loans, and other funding for everyday business needs and growth. Up to $250K with instant decisions. https://creditbanc.io/small-business-funding
+- **SBA Financing** — Government-backed financing for working capital, acquisitions, real estate, refinancing, startup costs, and larger growth plans. Terms up to 25 years. Amounts vary by program, up to $10 million for SBA commercial real estate and business acquisitions. https://creditbanc.io/sba-loans
+- **Real Estate Financing** — Property financing for investors and business owners: rentals, fix-and-flips, construction, commercial mortgages, and owner-occupied real estate. Loans up to $50 million depending on the program (ground-up construction is the largest). https://creditbanc.io/real-estate-financing
+- **Small Business Funding** — Working capital, equipment financing, lines of credit, term loans, and other funding for everyday business needs and growth. Fast options: instant decisions up to $250K, and up to $500K in as little as 24 hours for qualifying applicants. Larger programs go up to $5 million (term loans, working capital) and up to $25 million (equipment financing). https://creditbanc.io/small-business-funding
 
 ## How it works
 
@@ -26,7 +26,8 @@ There is no obligation and no impact on your credit to get started.
 
 ## Key facts
 
-- **Funding speed**: Up to $500K in as little as 24 hours for qualifying small business applicants
+- **Funding speed**: Instant decisions up to $250K; up to $500K in as little as 24 hours for qualifying small business applicants
+- **Funding amounts**: Fast funding tops out at $500K. Larger amounts go through longer programs: up to $5 million for term loans and working capital, up to $10 million for SBA real estate and acquisitions, up to $25 million for equipment, and up to $50 million for real estate construction
 - **Term length**: SBA financing offered with terms up to 25 years
 - **Payment structure**: Monthly payments, not daily or weekly debits
 - **Collateral**: Many small business products require no collateral for qualifying businesses
@@ -37,6 +38,7 @@ There is no obligation and no impact on your credit to get started.
 - Apply: https://creditbanc.io/apply-now
 - Email: support@creditbanc.io
 - Phone: 321-334-5099
+- Address: 27 The Plaza, Locust Valley, NY 11560, United States
 - Privacy Policy: https://creditbanc.io/privacypolicy
 
 ## Reference

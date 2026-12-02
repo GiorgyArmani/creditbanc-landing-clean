@@ -5,7 +5,7 @@ import Navbar from "@/components/sections/Navbar";
 import Footer from "@/components/sections/Footer";
 import { FloatingSupport } from "@/components/floating-support";
 import { getPosts, getPost } from "@/lib/blog";
-import { blogPostingLd } from "@/lib/schema";
+import { BLOG_AUTHOR, blogPostingLd } from "@/lib/schema";
 
 export const revalidate = 3600;
 
@@ -24,8 +24,9 @@ export async function generateMetadata({
   const post = await getPost(slug);
   if (!post) return {};
   return {
-    title: `${post.title} | Credit Banc`,
+    title: post.title,
     description: post.excerpt,
+    authors: [{ name: BLOG_AUTHOR.fullName, url: "/about" }],
     alternates: { canonical: `/blog/${slug}` },
     openGraph: {
       title: post.title,
@@ -79,7 +80,13 @@ export default async function BlogPost({
           <h1 className="font-headline text-4xl font-extrabold tracking-tight text-on-secondary-fixed">
             {post.title}
           </h1>
-          <p className="mt-3 text-sm text-cb-gray">{post.publishedLabel}</p>
+          <p className="mt-3 text-sm text-cb-gray">
+            By{" "}
+            <Link href="/about" className="font-semibold text-on-secondary-fixed hover:text-[#1f6b4e]">
+              {BLOG_AUTHOR.fullName}
+            </Link>
+            , {BLOG_AUTHOR.role} · {post.publishedLabel}
+          </p>
 
           {post.image && (
             <img

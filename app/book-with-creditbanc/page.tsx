@@ -8,7 +8,7 @@ import OpenAIConversion from '@/components/OpenAIConversion';
 import { LEAD_EVENT_AT } from '@/lib/openai-pixel';
 
 export const metadata: Metadata = {
-  title: 'Book Your Call — Credit Banc',
+  title: 'Book Your Call',
   description:
     'You’re pre-qualified. Pick a time with a Credit Banc advisor — your details are already filled in. 15 minutes, an honest read on your numbers, no pitch deck.',
   alternates: { canonical: '/book-with-creditbanc' },

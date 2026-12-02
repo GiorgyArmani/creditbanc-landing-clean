@@ -8,7 +8,7 @@ import { getPosts } from "@/lib/blog";
 export const revalidate = 3600;
 
 export const metadata = {
-  title: "Blog | Credit Banc",
+  title: "Blog",
   description:
     "Straight talk on business funding, cash flow, and growth from Credit Banc.",
 };

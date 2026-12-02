@@ -108,16 +108,28 @@ export default function Footer() {
         </FooterColumn>
       </div>
       <div className="max-w-7xl mx-auto mt-12 md:mt-20 pt-8 md:pt-10 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
-        <p className="text-xs tracking-wide text-center md:text-left">
-          Need to contact us? Please email the team at{' '}
+        {/* Sitewide company details (NAP) for search and AI crawlers. */}
+        <address className="not-italic text-xs tracking-wide text-center md:text-left leading-relaxed">
+          <span className="text-white font-semibold">Credit Banc</span>. SBA,
+          real estate, and small business financing across the United States.
+          <br />
+          {SITE.address.street}, {SITE.address.city}, {SITE.address.region}{' '}
+          {SITE.address.postalCode}
+          {' · '}
+          <a
+            href={SITE.phoneTel}
+            className="text-white hover:text-primary-container transition-colors"
+          >
+            {SITE.phone}
+          </a>
+          {' · '}
           <a
             href={`mailto:${SITE.email}`}
             className="text-white hover:text-primary-container transition-colors"
           >
             {SITE.email}
           </a>
-          .
-        </p>
+        </address>
         <div className="flex flex-wrap justify-center gap-6 md:gap-8 text-xs tracking-wide">
           <a
             href={ROUTES.privacy}

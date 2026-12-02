@@ -26,7 +26,7 @@ export async function generateMetadata({
   if (!advisor) return {};
   const name = advisor.fullName ?? advisor.name;
   return {
-    title: `Schedule a Call with ${name} — Credit Banc`,
+    title: `Schedule a Call with ${name}`,
     description: `Book a free 15-minute strategy call with ${name}, your Credit Banc Business Advisor. Get clear, get strategic, and build a funding plan that fits your business.`,
     alternates: { canonical: `/schedule/${slug}` },
     openGraph: {

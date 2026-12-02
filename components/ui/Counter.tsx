@@ -115,6 +115,8 @@ export default function Counter({
     if (alreadyVisible) {
       start();
     } else {
+      // Reset the server-rendered final value off-screen so the count-up still plays.
+      writeValue(propsRef.current.from);
       observer = new IntersectionObserver(
         (entries) => {
           for (const entry of entries) {
@@ -139,9 +141,12 @@ export default function Counter({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Server HTML carries the final number so crawlers (and no-JS readers) see real stats.
+  const target = stops && stops.length > 0 ? stops[stops.length - 1] : (to ?? 0);
+
   return (
     <span ref={ref} className={className}>
-      {`${prefix}${formatNumber(from, decimals)}${suffix}`}
+      {`${prefix}${formatNumber(target, decimals)}${suffix}`}
     </span>
   );
 }

@@ -3,7 +3,7 @@
 // (that cross-linking is what lets Google / AI crawlers connect the graph).
 
 import { SITE } from '@/lib/site';
-import { FORBES_AUTHOR_URL, type TeamMember } from '@/lib/team';
+import { FORBES_AUTHOR_URL, TEAM_MEMBERS, type TeamMember } from '@/lib/team';
 import type { BlogPost } from '@/lib/blog';
 import { type ProgramCategory, programsForCategory } from '@/lib/programs';
 
@@ -50,9 +50,13 @@ export function personLd(member: TeamMember) {
   };
 }
 
+// The GHL feed carries no per-post author, so every post is credited to the founder.
+export const BLOG_AUTHOR = TEAM_MEMBERS.find((m) => m.slug === 'matthew-meehan')!;
+
 /** BlogPosting schema for a single /blog/[slug] post. */
 export function blogPostingLd(post: BlogPost, slug: string) {
   const url = `${base}/blog/${slug}`;
+  const author = personLd(BLOG_AUTHOR);
 
   let iso: string | undefined;
   if (post.pubDate) {
@@ -73,7 +77,15 @@ export function blogPostingLd(post: BlogPost, slug: string) {
     ...(post.image ? { image: [post.image] } : {}),
     ...(iso ? { datePublished: iso, dateModified: iso } : {}),
     ...(post.categories?.length ? { articleSection: post.categories } : {}),
-    author: { '@type': 'Organization', name: 'Credit Banc', '@id': ORG_ID },
+    // Same Person @id as the schedule page; phone/email left off on purpose.
+    author: {
+      '@type': 'Person',
+      '@id': author['@id'],
+      name: author.name,
+      jobTitle: author.jobTitle,
+      url: author.url,
+      sameAs: author.sameAs,
+    },
     publisher: { '@id': ORG_ID },
   };
 }

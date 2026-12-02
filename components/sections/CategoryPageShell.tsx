@@ -10,7 +10,7 @@ import { categoryServiceLd } from '@/lib/schema';
 /** Page <metadata> for a category route — keeps the route files one-liners. */
 export function categoryMetadata(category: ProgramCategory): Metadata {
   return {
-    title: category.metaTitle,
+    title: { absolute: category.metaTitle },
     description: category.metaDescription,
     alternates: { canonical: `/${category.slug}` },
     openGraph: {

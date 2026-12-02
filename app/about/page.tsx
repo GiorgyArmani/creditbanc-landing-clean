@@ -15,7 +15,7 @@ import { TEAM_MEMBERS } from '@/lib/team';
 import { personLd } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'About Credit Banc — Meet the People Behind the Funding',
+  title: { absolute: 'About Credit Banc — Meet the People Behind the Funding' },
   description:
     'Credit Banc is built around real Advisors who help business owners compare options, understand the structure, and choose capital that fits. Meet the team and see us in the press.',
   alternates: { canonical: '/about' },

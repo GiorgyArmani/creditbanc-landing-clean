@@ -8,7 +8,7 @@ import ReferralPartnerCall from '@/components/ReferralPartnerCall';
 // every partner — only the referral_partner param changes, which the embedded
 // GHL calendar reads for attribution.
 export const metadata: Metadata = {
-  title: 'Book Your Call — Credit Banc',
+  title: 'Book Your Call',
   description:
     'We’ve got your info. Skip the wait and pick a time on the calendar to talk funding options with a dedicated Credit Banc Advisor.',
   alternates: { canonical: '/referral-partner-call' },

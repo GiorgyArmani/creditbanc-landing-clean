@@ -9,7 +9,7 @@ import OpenAIConversion from '@/components/OpenAIConversion';
 // URL exactly. `/appointment-confirmation` is aliased to this route in
 // next.config.js for older calendar configs that still point at the short path.
 export const metadata: Metadata = {
-  title: 'You’re Booked — Credit Banc',
+  title: 'You’re Booked',
   description:
     'Your 15-minute call with a Credit Banc Advisor is confirmed. Here’s what to expect before we talk.',
   alternates: { canonical: '/appointment-confirmation-received' },

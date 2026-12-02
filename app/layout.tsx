@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import { Manrope, Inter } from 'next/font/google';
 import './globals.css';
 import Providers from './providers';
@@ -106,6 +105,14 @@ const ORGANIZATION_LD = {
   slogan: 'Credit & capital to grow',
   email: SITE.email,
   telephone: `+1-${SITE.phone}`,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: SITE.address.street,
+    addressLocality: SITE.address.city,
+    addressRegion: SITE.address.region,
+    postalCode: SITE.address.postalCode,
+    addressCountry: SITE.address.country,
+  },
   areaServed: {
     '@type': 'Country',
     name: 'United States',
@@ -211,22 +218,20 @@ export default function RootLayout({
       className={`${manrope.variable} ${inter.variable}`}
     >
       <head>
-        <Script
+        {/* Plain <script> tags so the JSON-LD is in the server HTML; next/script's beforeInteractive injects it client-side. */}
+        <script
           id="ld-organization"
           type="application/ld+json"
-          strategy="beforeInteractive"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_LD) }}
         />
-        <Script
+        <script
           id="ld-website"
           type="application/ld+json"
-          strategy="beforeInteractive"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE_LD) }}
         />
-        <Script
+        <script
           id="ld-services"
           type="application/ld+json"
-          strategy="beforeInteractive"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(SERVICE_LD) }}
         />
         {/* ChatGPT Ads measurement. Renders nothing until the pixel ID is set. */}

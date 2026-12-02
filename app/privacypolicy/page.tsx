@@ -4,7 +4,7 @@ import Footer from '@/components/sections/Footer';
 import { SITE } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy & Terms of Service — Credit Banc',
+  title: 'Privacy Policy & Terms of Service',
   description:
     'Privacy Policy and Terms of Service for Credit Banc. Read the legal terms that govern your use of creditbanc.io.',
   alternates: { canonical: '/privacypolicy' },

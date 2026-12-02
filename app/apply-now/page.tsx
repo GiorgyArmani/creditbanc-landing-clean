@@ -5,7 +5,7 @@ import Footer from '@/components/sections/Footer';
 import ApplyNowFunnel from '@/components/ApplyNowFunnel';
 
 export const metadata: Metadata = {
-  title: 'Schedule Your Call — Credit Banc',
+  title: 'Schedule Your Call',
   description:
     'Lock in your 15-minute call with a Credit Banc advisor. No pitch deck, no script — just an honest read on your numbers and the right capital structure.',
   alternates: { canonical: '/apply-now' },

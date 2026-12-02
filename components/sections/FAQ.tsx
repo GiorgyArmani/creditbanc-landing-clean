@@ -1,8 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import Script from 'next/script';
-import { AnimatePresence, motion } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 
 export const FAQ_ITEMS: { q: string; a: string[] }[] = [
@@ -124,10 +123,10 @@ export default function FAQ({
           : undefined
       }
     >
-      <Script
+      {/* Plain <script> so the FAQPage markup is in the server HTML for crawlers. */}
+      <script
         id="ld-faq"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_LD) }}
       />
       <div className="max-w-4xl mx-auto">
@@ -200,16 +199,14 @@ export default function FAQ({
           </button>
         </motion.div>
 
-        <AnimatePresence initial={false}>
-          {sectionOpen && (
+        {/* Collapsed panels stay in the DOM (height 0 + inert) so the answers ship in the server HTML. */}
             <motion.div
               id="faq-list"
-              key="faq-list"
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: 'auto', opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
+              initial={false}
+              animate={sectionOpen ? { height: 'auto', opacity: 1 } : { height: 0, opacity: 0 }}
               transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
               className="overflow-hidden"
+              inert={!sectionOpen}
             >
               <div className="space-y-3 pt-2">
                 {FAQ_ITEMS.map((item, i) => {
@@ -247,14 +244,11 @@ export default function FAQ({
                           <ChevronDown className="h-5 w-5" />
                         </motion.span>
                       </button>
-                      <AnimatePresence initial={false}>
-                        {isOpen && (
                           <motion.div
                             id={`faq-panel-${i}`}
-                            key="content"
-                            initial={{ height: 0, opacity: 0 }}
-                            animate={{ height: 'auto', opacity: 1 }}
-                            exit={{ height: 0, opacity: 0 }}
+                            initial={false}
+                            animate={isOpen ? { height: 'auto', opacity: 1 } : { height: 0, opacity: 0 }}
+                            inert={!isOpen}
                             transition={{
                               duration: 0.3,
                               ease: [0.22, 1, 0.36, 1],
@@ -271,15 +265,11 @@ export default function FAQ({
                               ))}
                             </div>
                           </motion.div>
-                        )}
-                      </AnimatePresence>
                     </div>
                   );
                 })}
               </div>
             </motion.div>
-          )}
-        </AnimatePresence>
       </div>
     </section>
   );

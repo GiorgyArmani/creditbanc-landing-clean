@@ -16,7 +16,7 @@ import {
 // the duplicate-content shape search engines penalize, and organic traffic
 // would contaminate the test anyway. This page is not in the sitemap either.
 export const metadata: Metadata = {
-  title: 'Daily MCA Payments? See Your Options — Credit Banc',
+  title: 'Daily MCA Payments? See Your Options',
   description:
     'Still making daily or weekly merchant cash advance payments? See whether you may qualify to replace high-frequency payments with a better-structured financing option.',
   alternates: { canonical: '/daily-payments' },
