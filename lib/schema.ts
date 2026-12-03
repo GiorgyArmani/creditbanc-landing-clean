@@ -50,8 +50,8 @@ export function personLd(member: TeamMember) {
   };
 }
 
-// The GHL feed carries no per-post author, so every post is credited to the founder.
-export const BLOG_AUTHOR = TEAM_MEMBERS.find((m) => m.slug === 'matthew-meehan')!;
+// The GHL feed carries no per-post author, so every post is credited to Lou (per Jenny, Dec 2026).
+export const BLOG_AUTHOR = TEAM_MEMBERS.find((m) => m.slug === 'luigi-rosabianca')!;
 
 /** BlogPosting schema for a single /blog/[slug] post. */
 export function blogPostingLd(post: BlogPost, slug: string) {
